@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop de Programação</title>
+</head>
+
+<body>
+    <form>
+        <h1 align="center">Workshop de Programação</h1>
+        <fieldset>
+            <legend><b>Informações Pessoais</b></legend>
+            <div>
+                <label for="nome">Nome Completo</label>
+                <input type="text" for="nome" required>
+            </div>
+
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" required>
+            </div>
+
+            <div>
+                <label for="idade">Idade:</label>
+                <input type="number">
+            </div>
+
+            <div><label for="data_inscricao">Data de Inscrição:</label>
+                <input type="date">
+            </div>
+
+        </fieldset>
+
+        <fieldset>
+            <legend><b>Curso Desejado</b></legend>
+            <div>
+                <label for="tipo">Escolha um</label>
+                <div>
+                    <input type="radio" value="front_end" name="tipo_inscrição">
+                    <label for="curso">Front-End</label>
+                </div>
+
+                <div>
+                    <input type="radio" value="back_end" name="tipo_inscrição">
+                    <label for="curso">Back-End</label>
+                </div>
+
+                <div>
+                    <input type="radio" value="mobile" name="tipo_inscrição">
+                    <label for="curso">Mobile</label>
+                </div>
+        </fieldset>
+
+        <div>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </div>
+
+
+
+    </form>
+
+
+</body>
+
+</html>

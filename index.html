@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+
+<body>
+    <h1 align="center">Inscrição para o TECSENAC 2026</h1>
+    <P>Preencha o formulário abaixo para garantir sua vaga no maior evento de tecnologia do ano</P>
+    <form>
+        <fieldset>
+            <legend><b>Informações pessoais</b></legend>
+            <div>
+                <label for="nome">Nome Completo</label>
+                <input type="text" for="nome" required>
+            </div>
+
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" required>
+            </div>
+
+            <div>
+                <label for="telefone">Telefone:</label>
+                <input type="number" placeholder="(xx) xxxxx-xxxx">
+            </div>
+
+            <div><label for="nascimento">Data de Nascimento</label>
+                <input type="date">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend><b>Preferências do Evento</b></legend>
+            <div>
+                <label for="tipo">Tipo de Inscrição (escolha uma)</label>
+                <div>
+                    <input type="radio" value="estudante" name="tipo_inscrição">
+                    <label for="estudante">Estudante</label>
+                </div>
+
+                <div>
+                    <input type="radio" value="profissional" name="tipo_inscrição">
+                    <label for="estudante">Profissional</label>
+                </div>
+
+                <div>
+                    <input type="radio" value="aposentado" name="tipo_inscrição">
+                    <label for="estudante">Aposentado</label>
+                </div>
+                <label for="interesses">Áreas de interesse (pode marcar várias opções)</label>
+
+                <div>
+                    <input type="checkbox" name="interesses[]">
+                    <label>Desenvolvimento Web</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" name="interesses[]">
+                    <label>Ciência de dados</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" name="interesses[]">
+                    <label>Inteligênica Artificial</label>
+                </div>
+
+                <div>
+                    <label for="nível_experiência">Seu nível de experiência (0 a 10)</label>
+                    <input type="range" min="0" max="10" value="5">
+                </div>
+
+                <div>
+                    <label for="palestra">Qual palestra te interessa?</label>
+                    <input list="sugestoes_palestras">
+                    <datalist id="sugestoes_palestras">
+                        <option value="O Futuro do React"></option>
+                        <option value="Machine Learning na prática"></option>
+                        <option value="Design Systems com Figma"></option>
+   
+                    </datalist>
+                </div>
+            </div>
+        </fieldset>
+        
+        <fieldset>
+            <legend><b>Extras</b></legend>
+            <div>
+                <label for="cor_cracha">Cor preferida para seu crachá:</label>
+                <input type="color" name="cor_cracha" value="#ffffff">
+            </div>
+
+            <div>
+                <label for="comprovante">Anexar comprovante de estudante (opcional):</label>
+                <input type="file">
+            </div>
+            <label for="observacoes">Observações</label>
+            <textarea name="observacoes" id="observacoes" rows="2"></textarea>
+        </fieldset>
+
+        <div>
+            <button type="submit">Garanta a sua vaga!</button>
+            <button type="reset">Limpar formulário</button>
+        </div>
+    </form>
+
+
+
+
+
+
+
+
+</body>
+
+</html>

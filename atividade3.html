@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULÁRIO DE PRÉ MATRÍCULA</title>
+</head>
+
+<body>
+
+    <form>
+        <h1 align="center">
+            <font color="green">Senac</font-color>
+        </h1>
+        <h2 align="center">
+            <font color="black">Formulário de Pré Matrícula</font-color>
+        </h2>
+        <hr color="green" width="60%">
+
+        <h2>
+            <font color="green">Dados do aluno</font-color>
+        </h2>
+        <br>
+
+        <form>
+            <label for="nome">
+                <font color="black"><b>Nome Completo</b></font-color>
+            </label>
+            <br>
+            <input type="text" for="nome">
+        </form>
+
+        <br>
+        <br>
+
+        <form>
+            <label for="email">
+                <font color="black"><b>Email:</b></font-color>
+            </label>
+            <br>
+            <input type="text" for="nome">
+        </form>
+
+        <br>
+        <br>
+
+        <form>
+            <label for="telefone">
+                <font color="black"><b>Telefone:</b></font-color>
+            </label>
+            <br>
+            <input type="tel" for="telefone">
+        </form>
+
+        <br>
+        <br>
+
+        <form>
+            <label for="cor_favorita">
+                <font color="black"><b>Cor Favorita:</b></font-color>
+            </label>
+            <br>
+            <input type="color">
+
+            <br>
+            <br>
+            <br>
+
+            <h2>
+                <font color="green">Curso</font-color>
+            </h2>
+            <label for="curso">
+                <font color=black><b>Escolha o curso:</b></font-color>
+            </label>
+            <br>
+            <select name="curso" id="curso">
+                <option value="informatica">Informatica</option>
+                <option value="logistica">Logística</option>
+                <option value="administrativo">Administrativo</option>
+            </select>
+
+            <br>
+            <br>
+
+            <label for="periodo"><b>Periodo:</b></label>
+            <br>
+            <br>
+
+            <div>
+                <input type="radio" value="manha" name="tipo-inscricao">
+                <label for="periodo">Manhã</label>
+                <br>
+                <input type="radio" value="tarde" name="tipo-inscricao">
+                <label for="periodo">Tarde</label>
+                <br>
+                <input type="radio" value="noite" name="tipo-inscricao">
+                <label for="periodo">Noite</label>
+            </div>
+
+            <br>
+
+            <h2>
+                <font color="green">Conhecimentos Prévios</font-color>
+            </h2>
+
+            <br>
+
+            <div>
+                <input type="checkbox" name="interesses[]">
+                <label>
+                    <font color="black">HTML</font-color>
+                </label>
+            </div>
+
+            <div>
+                <input type="checkbox" name="interesses[]">
+                <label>JavaScript</label>
+            </div>
+
+            <div>
+                <input type="checkbox" name="interesses[]">
+                <label>Banco de Dados</label>
+            </div>
+
+            <div>
+                <input type="checkbox" name="interesses[]">
+                <label>Nenhum Conhecimento</label>
+            </div>
+
+            <br>
+
+            <h2>
+                <font color="green">Avaliação Inicial</font-color>
+            </h2>
+
+            <b>
+                <font color="black">Nivel de Conhecimento em Tecnologia</font-color>
+            </b>
+            <br>
+            <input type="range" min="0" max="10" value="5">
+
+            <br>
+
+            <h2>
+                <font color="green">Documentos</font-color>
+            </h2>
+
+            <br>
+
+            <label for="documento"><font color="black"><b>Enviar Documento:</b></font-color></label>
+                <br>
+                <button type="submit">Escolher Arquivo</button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </form>
+
+</body>
+
+</html>
